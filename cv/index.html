@@ -1,230 +1,89 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><title>Evan Naraya | Full-Stack Engineer CV</title><link rel="canonical" href="https://evannaraya.com/cv/"><style>
-  /* ATS-safe: single column, black/white, system font, print-ready */
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  .sheet {
-    font-family: "Arial", "Helvetica Neue", Helvetica, sans-serif;
-    font-size: 11pt;
-    line-height: 1.4;
-    color: #000;
-    background: #fff;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 32px 36px;
-  }
-
-  /* ── NAME ── */
-  .name {
-    text-align: center;
-    font-size: 20pt;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    margin-bottom: 6px;
-  }
-
-  /* ── CONTACT LINE ── */
-  .contact {
-    text-align: center;
-    font-size: 9.5pt;
-    color: #000;
-    line-height:1.5;
-    margin-bottom: 12px;
-  }
-  .contact a { color: #000; text-decoration: none; }
-
-  /* ── SECTION HEADER ── */
-  .section-title {
-    font-size: 10.5pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    border-bottom: 1.5px solid #000;
-    padding-bottom: 2px;
-    margin-top: 14px;
-    margin-bottom: 7px;
-  }
-
-  /* ── SUMMARY ── */
-  .summary {
-    font-size: 10.5pt;
-    line-height: 1.5;
-    margin-bottom: 2px;
-  }
-
-  /* ── SKILLS ── */
-  .skills-grid {
-    display: grid;
-    grid-template-columns: 100px 1fr;
-    gap: 3px 8px;
-    font-size: 10pt;
-  }
-  .skill-label { font-weight: 700; }
-
-  /* ── EXPERIENCE / PROJECT ENTRY ── */
-  .entry { margin-bottom: 10px; }
-
-  .entry-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 2px;
-  }
-
-  .entry-org { font-weight: 700; font-size: 10.5pt; }
-  .entry-date { font-size: 10pt; white-space: nowrap; }
-  .entry-title { font-weight: 700; font-size: 10pt; }
-  .entry-note { font-style: italic; font-size: 9.5pt; color: #333; margin-bottom: 3px; }
-
-  ul {
-    padding-left: 16px;
-    margin-top: 4px;
-  }
-  ul li {
-    font-size: 10pt;
-    margin-bottom: 2px;
-    line-height: 1.45;
-  }
-
-  /* ── PROJECT TITLE ── */
-  .proj-title { font-weight: 700; font-size: 10pt; }
-  .proj-stack { font-weight: 400; }
-
-  /* ── PRINT ── */
-  @media print {
-    .toolbar { display:none }
-    .sheet { box-shadow:none; margin:0 auto; padding: 18px 24px; }
-    html, body { background:#fff }
-    @page { margin: 12mm 14mm; size: letter; }
-  }
-
-  html, body { background:#e9ecf1; margin:0 }
-  .sheet { margin:16px auto 40px; box-shadow:0 6px 26px #0002 }
-  a { color:#000 }
-  .toolbar { max-width:760px; margin:20px auto 0; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; font-family:Arial,Helvetica,sans-serif }
-  .toolbar a { font:600 13px Arial,Helvetica,sans-serif; color:#17314d; background:#fff; border:1px solid #c7d0db; border-radius:6px; padding:10px 15px; text-decoration:none }
-  .toolbar a.primary { background:#17314d; color:#fff; border-color:#17314d }
-  @media (max-width:640px){
-    .sheet { padding:24px 18px; margin:12px 8px 24px; font-size:10.5pt }
-    .toolbar { padding:0 8px }
-    .skills-grid { grid-template-columns:1fr; gap:0 }
-    .skill-label { margin-top:6px }
-    .entry-header { display:block }
-    .contact { font-size:9.5pt }
-  }
-  @media print { .sheet { margin:0; box-shadow:none } }
-</style></head><body class="cv-page">
-<div class="toolbar"><a href="/">← Back to portfolio</a><a class="primary" href="/assets/resumes/Evan_Naraya_Full-Stack_Engineer_CV.pdf" download="Evan_Naraya_Full-Stack_Engineer_CV.pdf">Download PDF ↓</a></div>
-<main class="sheet">
-<div class="name">EVAN NARAYA</div>
-
-<div class="contact">
-  Remote &nbsp;|&nbsp; +1 (959) 274-0897 &nbsp;|&nbsp; <a href="mailto:evannarayahp@gmail.com">evannarayahp@gmail.com</a><br>
-  <a href="https://www.linkedin.com/in/evannaraya">linkedin.com/in/evannaraya</a> &nbsp;|&nbsp; <a href="https://github.com/naraya07pedro-spec">github.com/naraya07pedro-spec</a> &nbsp;|&nbsp; <a href="https://evannaraya.com">evannaraya.com</a>
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='index,follow'><title>Evan Naraya | Front-End / Full-Stack Developer CV</title><link rel='canonical' href='https://evannaraya.com/cv/'><style>
+@page { size: Letter; margin: 0.6in 0.65in; }
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.38; color: #000; margin: 0; }
+h1 { font-size: 20pt; letter-spacing: 1px; margin: 0 0 3pt; text-align: center; }
+.contact { text-align: center; font-size: 10pt; margin: 0; }
+.contact a { color: #000; text-decoration: none; }
+.title { text-align: center; font-weight: bold; font-size: 11pt; margin: 8pt 0 2pt; }
+h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 1px solid #000; margin: 11pt 0 5pt; padding-bottom: 1pt; }
+p { margin: 0 0 3pt; }
+.row { display: block; margin-top: 7pt; }
+.row .left { font-weight: bold; }
+.dates { float: right; font-weight: normal; }
+.role { font-style: italic; margin: 0; }
+.note { margin: 0; font-size: 10pt; }
+.b { margin: 0 0 2pt 12pt; text-indent: -10pt; }
+.skill b { font-weight: bold; }
+.entry { page-break-inside: avoid; }
+a { color: #000; }
+@media screen{body{max-width:780px;margin:0 auto;padding:28px 32px}}.toolbar{display:flex;justify-content:space-between;margin-bottom:18px;font-size:10pt}@media print{.toolbar{display:none}}</style></head><body><nav class='toolbar'><a href='/'>← Back to portfolio</a><a href='/assets/resumes/Evan_Naraya_Full-Stack_Engineer_CV.pdf' download='Evan_Naraya_Full-Stack_Engineer_CV.pdf'>Download PDF ↓</a></nav>
+<h1>EVAN NARAYA</h1>
+<p class='contact'>Remote | +1 (959) 274-0897 | evannarayahp@gmail.com</p>
+<p class='contact'><a href='https://linkedin.com/in/evannaraya'>https://linkedin.com/in/evannaraya</a> | <a href='https://github.com/naraya07pedro-spec'>https://github.com/naraya07pedro-spec</a> | <a href='https://evannaraya.com'>https://evannaraya.com</a></p>
+<p class='title'>Front-End / Full-Stack Developer · React, Next.js, TypeScript</p>
+<h2>Summary</h2>
+<p>Front-end developer working in React, Next.js and TypeScript. Since July 2026 I have delivered 6 client websites, 4 of them live today, with responsive service, pricing and booking pages connected to WhatsApp inquiry flows. I also built a Next.js operations console and an installable wellness web app (PWA), and can build the API behind the interface with Python, FastAPI and PostgreSQL. Open to remote contract and full-time roles.</p>
+<h2>Skills</h2>
+<p class='skill'><b>Frontend:</b> React, Next.js, TypeScript, JavaScript, HTML, CSS, responsive design, PWA, WordPress, Elementor</p>
+<p class='skill'><b>Backend:</b> Python, FastAPI, Pydantic, SQLAlchemy, Node.js, Fastify, REST APIs, webhooks</p>
+<p class='skill'><b>Data:</b> PostgreSQL, Supabase, Prisma, SQL migrations</p>
+<p class='skill'><b>Automation:</b> n8n, API integration, workflow orchestration</p>
+<p class='skill'><b>Testing &amp; Delivery:</b> Playwright, pytest, Docker, GitHub Actions, Git</p>
+<h2>Experience</h2>
+<div class='entry'>
+<p class='row'><span class='left'>VAREVANT</span><span class='dates'>Jul 2026 – Present</span></p>
+<p class='role'>Full-Stack Engineer (Independent) · Remote</p>
+<p class='b'>• Delivered 6 client websites for small and mid-sized businesses; 4 are live today: PT Geget Gigit, Prestige Autodetailing, DaddySuperClean and Rerotian Solo.</p>
+<p class='b'>• Built responsive service, pricing, project-showcase and FAQ pages with WhatsApp booking and inquiry flows.</p>
+<p class='b'>• Built client sites with HTML, CSS and JavaScript, and with WordPress and Elementor for DaddySuperClean.</p>
+<p class='b'>• Engineered outreach automation control logic with ownership checks, state revalidation and human-approval gates.</p>
 </div>
-
-<!-- TITLE + SUMMARY -->
-<div class="section-title">Full-Stack Engineer &nbsp;·&nbsp; Python, FastAPI, PostgreSQL, TypeScript, Next.js</div>
-<p class="summary">
-  Full-stack engineer who ships client websites and the backend systems behind them, using Python, FastAPI, PostgreSQL, TypeScript and Next.js. Delivered 6 client websites, plus lead-generation automation for a corporate events company that contributed to approximately 2× lead volume. Integrated 21 operational workflows into one AI-assisted command center for a travel operator. Open to remote contract and full-time roles.
-</p>
-
-<!-- SKILLS -->
-<div class="section-title">Skills</div>
-<div class="skills-grid">
-  <span class="skill-label">Backend</span>
-  <span>Python, FastAPI, Pydantic, SQLAlchemy, TypeScript, Node.js, Fastify, REST, webhooks, HMAC, idempotency</span>
-
-  <span class="skill-label">Frontend</span>
-  <span>TypeScript, JavaScript, HTML, CSS, Next.js, React, responsive design, WordPress, Elementor</span>
-
-  <span class="skill-label">Automation</span>
-  <span>n8n, API integration, workflow orchestration</span>
-
-  <span class="skill-label">Data &amp; Storage</span>
-  <span>PostgreSQL, Supabase, Prisma, SQL migrations</span>
-
-  <span class="skill-label">Testing &amp; Delivery</span>
-  <span>pytest, Playwright, Docker, GitHub Actions, Git</span>
+<div class='entry'>
+<p class='row'><span class='left'>EZUmrah</span><span class='dates'>Sep – Oct 2026</span></p>
+<p class='role'>Freelance Automation &amp; Integration Engineer · Remote</p>
+<p class='note'>Client engagement via VAREVANT</p>
+<p class='b'>• Integrated 21 operational workflows into one AI-assisted command center.</p>
+<p class='b'>• Consolidated coordination, exception visibility and process monitoring in one view, reducing manual handoffs and exposing bottlenecks.</p>
+<p class='b'>• Built API-connected workflows between business applications, handled configuration and troubleshooting, and supported testing and handoff.</p>
 </div>
-
-<!-- EXPERIENCE -->
-<div class="section-title">Experience</div>
-
-<div class="entry">
-  <div class="entry-header">
-    <span class="entry-org">VAREVANT</span>
-    <span class="entry-date">Jul 2026 – Present</span>
-  </div>
-  <div class="entry-title">Full-Stack Engineer (Independent) · Remote</div>
-  <ul>
-    <li>Delivered 6 client websites for small and mid-sized businesses; 4 currently live, including Prestige Autodetailing, DaddySuperClean and Rerotian Solo.</li>
-    <li>Built responsive service, pricing, project-showcase and FAQ pages with WhatsApp booking and inquiry flows.</li>
-    <li>Engineered outreach automation control logic with ownership checks, state revalidation and human-approval gates.</li>
-  </ul>
+<div class='entry'>
+<p class='row'><span class='left'>PT Geget Gigit</span><span class='dates'>Jul – Sep 2026</span></p>
+<p class='role'>Freelance Full-Stack Engineer · Remote</p>
+<p class='note'>Client engagement via VAREVANT</p>
+<p class='b'>• Built the company website (gegetgigit.com): service pages, case studies, full portfolio and a project-brief form that hands off to WhatsApp.</p>
+<p class='b'>• Built n8n workflows connecting LinkedIn, email and the website for lead generation, automated outreach and follow-up.</p>
+<p class='b'>• Contributed to approximately 2x lead volume while reducing repetitive marketing coordination.</p>
 </div>
-
-<div class="entry">
-  <div class="entry-header">
-    <span class="entry-org">EZUmrah</span>
-    <span class="entry-date">Sep – Oct 2026</span>
-  </div>
-  <div class="entry-title">Freelance Automation &amp; Integration Engineer · Remote</div>
-  <div class="entry-note">Client engagement via VAREVANT</div>
-  <ul>
-    <li>Integrated 21 operational workflows into one AI-assisted command center.</li>
-    <li>Consolidated coordination, exception visibility and process monitoring in one view, reducing manual handoffs and exposing bottlenecks.</li>
-  </ul>
+<h2>Projects</h2>
+<div class='entry'>
+<p class='row'><span class='left'>WellnessHubID</span> | HTML · CSS · JavaScript · PWA</p>
+<p class='note'><a href='https://wellnesshubid.netlify.app'>https://wellnesshubid.netlify.app</a></p>
+<p class='b'>• Built a multi-page wellness web app solo: calorie calculator, meal and training guides, habit tracking and goal planning.</p>
+<p class='b'>• Installable PWA with a service worker for offline use; also offered as Android APKs from the live site.</p>
 </div>
-
-<div class="entry">
-  <div class="entry-header">
-    <span class="entry-org">PT Geget Gigit</span>
-    <span class="entry-date">Jul – Sep 2026</span>
-  </div>
-  <div class="entry-title">Freelance Full-Stack Engineer · Remote</div>
-  <div class="entry-note">Client engagement via VAREVANT</div>
-  <ul>
-    <li>Built the company website (<a href="https://gegetgigit.com" style="color:#000;text-decoration:none">gegetgigit.com</a>): service pages, case studies, full portfolio and a project-brief form that hands off to WhatsApp.</li>
-    <li>Built n8n workflows connecting LinkedIn, email and the website for lead generation, automated outreach and follow-up.</li>
-    <li>Contributed to approximately 2× lead volume while reducing repetitive marketing coordination.</li>
-  </ul>
+<div class='entry'>
+<p class='row'><span class='left'>Full-Stack AI Operations Console</span> | Next.js · TypeScript · Fastify · Prisma · PostgreSQL</p>
+<p class='note'><a href='https://github.com/naraya07pedro-spec/fullstack-ai-operations-console'>https://github.com/naraya07pedro-spec/fullstack-ai-operations-console</a></p>
+<p class='b'>• Built the Next.js/React interface (dashboard, approvals, execution history and event timelines on desktop and mobile) over a Fastify API, PostgreSQL and a separate worker.</p>
+<p class='b'>• Reviewed CI run: 58 system checks and 20 browser cases (native and Docker); the integration is a deterministic sandbox, not a live LLM.</p>
 </div>
-
-<!-- PROJECTS -->
-<div class="section-title">Projects</div>
-
-<div class="entry">
-  <div class="proj-title">WellnessHubID &nbsp;<span class="proj-stack">| React · Vite · JavaScript · Android APK &nbsp;|&nbsp; <a href="https://wellnesshubid.netlify.app" style="color:#000;text-decoration:none">wellnesshubid.netlify.app</a></span></div>
-  <ul>
-    <li>Designed and built a wellness web app solo: calorie calculator, body-fit and discipline tracking, bioscan and meal modules.</li>
-    <li>Shipped to the web and packaged as an Android APK.</li>
-  </ul>
+<div class='entry'>
+<p class='row'><span class='left'>Portfolio website</span> | HTML · CSS · JavaScript · Playwright</p>
+<p class='note'><a href='https://evannaraya.com'>https://evannaraya.com</a></p>
+<p class='b'>• Built my portfolio as a static, responsive site with live client-site captures and a downloadable CV.</p>
+<p class='b'>• Covered it with Playwright end-to-end and responsive tests in Chromium and Firefox, plus a public-secret scan.</p>
 </div>
-
-<div class="entry">
-  <div class="proj-title">Bounded Agent Runtime &nbsp;<span class="proj-stack">| Python · FastAPI · PostgreSQL</span></div>
-  <ul>
-    <li>Implemented approval-bound dispatch, lease-fenced worker updates, and recovery for uncertain external outcomes.</li>
-    <li>261 passing tests; tested process death and reconciliation scenarios.</li>
-  </ul>
+<div class='entry'>
+<p class='row'><span class='left'>Bounded Agent Runtime</span> | Python · FastAPI · PostgreSQL</p>
+<p class='note'><a href='https://github.com/naraya07pedro-spec/agent-runtime-python'>https://github.com/naraya07pedro-spec/agent-runtime-python</a></p>
+<p class='b'>• Built a Python runtime that gates agent actions behind approvals and recovers when an external call's outcome is unknown.</p>
+<p class='b'>• v2 reference archive: 261 passing tests, including process-death and reconciliation scenarios.</p>
 </div>
-
-<div class="entry">
-  <div class="proj-title">Production Integration Reference &nbsp;<span class="proj-stack">| TypeScript · PostgreSQL</span></div>
-  <ul>
-    <li>Built HMAC-verified webhook intake, atomic event reservation, and bounded retries.</li>
-    <li>PostgreSQL concurrency test recorded one fixture send across 12 duplicate requests.</li>
-  </ul>
+<div class='entry'>
+<p class='row'><span class='left'>Production Integration Reference</span> | TypeScript · PostgreSQL</p>
+<p class='note'><a href='https://github.com/naraya07pedro-spec/production-integration-reference'>https://github.com/naraya07pedro-spec/production-integration-reference</a></p>
+<p class='b'>• Built HMAC-verified webhook intake, atomic event reservation and bounded retries.</p>
+<p class='b'>• A unique-constraint reservation picks one winner before sending; CI exercises 12 concurrent duplicates.</p>
 </div>
-
-<div class="entry">
-  <div class="proj-title">Full-Stack AI Operations Console &nbsp;<span class="proj-stack">| Next.js · Fastify · Prisma</span></div>
-  <ul>
-    <li>Developed role-based workflow control, versioned snapshots, human approvals, and recoverable workers.</li>
-    <li>Validated through API and browser tests against a deterministic HTTP sandbox.</li>
-  </ul>
-</div>
-
-</main></body></html>
+</body></html>
