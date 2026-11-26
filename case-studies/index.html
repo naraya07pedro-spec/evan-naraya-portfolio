@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case Studies | Evan Naraya, Front-End / Full-Stack Developer</title>
+<meta name="description" content="Two front-end case studies by Evan Naraya: a client brief turned into the live Geget Gigit website, and a Canva mockup turned into the WellnessHubID web app.">
+<link rel="canonical" href="https://evannaraya.com/case-studies/">
+<meta property="og:title" content="Case Studies | Evan Naraya">
+<meta property="og:description" content="Brief to live site, mockup to shipped web app. What was asked for, what shipped, and what changed.">
+<meta property="og:image" content="https://evannaraya.com/assets/case-studies/geget-portfolio.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2305050a'/%3E%3Ctext x='32' y='40' fill='white' font-family='Arial' font-weight='bold' font-size='25' text-anchor='middle'%3EEN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&amp;display=swap">
+<style>
+:root{--bg:#05050a;--bg2:#0c0c15;--ink:#f5f4fa;--muted:#a3a2b3;--violet:#a38bfa;--line:rgba(255,255,255,.13)}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--violet)}a:hover{color:#fff}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid #aa90ff;outline-offset:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:14px}
+.top a{color:var(--ink);text-decoration:none}
+.top .mono{font-weight:800;letter-spacing:.2em}
+header.intro{padding:72px 0 40px}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.03em;margin:0 0 20px}
+h1 em{font-style:normal;color:var(--violet)}
+.lead{font-size:18px;color:var(--muted);max-width:680px;margin:0}
+.toc{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.toc a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--violet)}
+article{border-top:1px solid var(--line);padding:64px 0}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.02em;margin:0 0 10px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 28px}
+h3{font-size:20px;margin:40px 0 12px}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:20px}li{margin:0 0 6px}
+figure{margin:24px 0;background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+figcaption{font-size:13px;color:var(--muted);padding:12px 16px;border-top:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:20px;align-items:start}
+.pair figure{margin:0}
+.pair .mock img{margin:0 auto;max-height:430px;width:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td:first-child{width:42%;color:var(--muted)}
+.note{border-left:3px solid var(--violet);padding:10px 16px;background:var(--bg2);border-radius:0 10px 10px 0;font-size:15px}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;margin-top:22px}
+code{font-size:14px;background:var(--bg2);padding:1px 6px;border-radius:5px}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--ink);text-decoration:none;margin-left:18px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}td:first-child{width:auto}th,td{padding:10px 8px}table{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top" aria-label="Site"><a class="mono" href="/">E N</a><span><a href="/">← Portfolio</a></span></nav>
+<main>
+<header class="intro">
+<p class="kicker">Case studies · Front-end</p>
+<h1>From brief and mockup<br>to <em>shipped pages.</em></h1>
+<p class="lead">Two projects, shown from the starting material to the live result: what was asked for, what shipped, and what changed on the way. Every claim below can be checked on the live sites or in the public source.</p>
+<div class="toc"><a href="#geget">Geget Gigit: client brief → live website</a><a href="#wellness">WellnessHubID: Canva mockup → web app</a></div>
+</header>
+
+<article id="geget" aria-labelledby="geget-h">
+<h2 id="geget-h">Geget Gigit: client brief to live website</h2>
+<p class="meta">PT Geget Gigit · corporate events and exhibitions company, Jakarta · Client work via VAREVANT · HTML, CSS, JavaScript</p>
+
+<h3>The starting point</h3>
+<p>The client supplied a written website brief, not a visual design. In short, it asked for:</p>
+<ul>
+<li>The three core services visible right away: event organizing, exhibition and booth contracting, and multimedia. Annual reports, calendars and communication design get their own pages as supporting services.</li>
+<li>A site that works for two readers: the people who run a project, and the procurement team that checks whether a company qualifies as a vendor.</li>
+<li>Pages for services, portfolio case studies, company background, vendor information, articles, and a contact page that collects a project brief.</li>
+<li>Portfolio titles that say what the work was, and a form asking for company, service, location, timing and a description of the project.</li>
+</ul>
+
+<h3>What shipped</h3>
+<table>
+<thead><tr><th>Brief asked for</th><th>Live on gegetgigit.com</th></tr></thead>
+<tbody>
+<tr><td>Core and supporting services easy to find</td><td>Portfolio filters for Event Organizer, Exhibition Contractor, Multimedia, Annual Report, Corporate Calendars, Corporate Identity and Photography, plus a Services page.</td></tr>
+<tr><td>Case studies that explain each job</td><td>33 project pages, titled by client and work, for example “Pertamina SMEPP Exhibition Projects 2026”.</td></tr>
+<tr><td>A path for procurement teams</td><td>A Vendor Information page, linked from the footer and from the contact form (“For procurement and vendor documentation”).</td></tr>
+<tr><td>Articles to support search</td><td>An Insights &amp; Guides section, linked from the footer.</td></tr>
+<tr><td>Project brief form</td><td>Fields for company, contact person, project type (7 services), location, target date, WhatsApp number and project requirements.</td></tr>
+</tbody>
+</table>
+
+<figure><img src="/assets/case-studies/geget-portfolio.webp" width="1546" height="726" loading="lazy" decoding="async" alt="Geget Gigit portfolio page with service filters and project cards"><figcaption>Portfolio page with service filters. 33 projects are listed.</figcaption></figure>
+<figure><img src="/assets/case-studies/geget-brief-form.webp" width="1546" height="726" loading="lazy" decoding="async" alt="Geget Gigit project inquiry form with company, project type, location, timeline and requirements fields"><figcaption>Project brief form. Every field is optional, and the message can be reviewed before it is sent.</figcaption></figure>
+
+<h3>Where the build differs from the brief</h3>
+<p class="note">The brief described form submissions going into a CRM or internal dashboard. The live form does not do that. It composes the inquiry and hands it off to WhatsApp.</p>
+
+<div class="links"><a href="https://gegetgigit.com" target="_blank" rel="noopener noreferrer">gegetgigit.com ↗</a><a href="https://gegetgigit.com/kontak/" target="_blank" rel="noopener noreferrer">Project brief form ↗</a></div>
+</article>
+
+<article id="wellness" aria-labelledby="wellness-h">
+<h2 id="wellness-h">WellnessHubID: Canva mockup to web app</h2>
+<p class="meta">Own product · Designed in Canva, built by hand · Vanilla HTML, CSS and JavaScript, web app manifest, service worker</p>
+
+<h3>The starting point</h3>
+<p>The first version was a mobile landing-page mockup I made in Canva, starting from a Canva template. It set the brand: a “Wellness / Hub Indonesia” wordmark, green on a dark background, Instagram, YouTube, WhatsApp and TikTok icons, and three stacked buttons: <em>Hitung Kaloriku</em> (count my calories), <em>Scan tubuhku</em> (scan my body) and <em>Gugah semangat ku</em> (motivate me).</p>
+
+<div class="pair">
+<figure class="mock"><img src="/assets/case-studies/wellness-canva-mockup.webp" width="344" height="386" loading="lazy" decoding="async" alt="Canva mobile mockup for Wellness Hub Indonesia with three buttons over a photo collage"><figcaption>Canva mockup (mobile).</figcaption></figure>
+<figure><img src="/assets/case-studies/wellness-live.webp" width="1546" height="726" loading="lazy" decoding="async" alt="Live WellnessHubID homepage with the headline Mulai sehat, Dari kondisi lo and a Hitung Kaloriku button"><figcaption>Live homepage today.</figcaption></figure>
+</div>
+
+<h3>What carried over, and what changed</h3>
+<table>
+<thead><tr><th>In the mockup</th><th>In the shipped app</th></tr></thead>
+<tbody>
+<tr><td>Wordmark, green-on-dark palette, four social icons</td><td>Kept the wordmark and the green on black. The header keeps two social icons, Instagram and TikTok.</td></tr>
+<tr><td><em>Hitung Kaloriku</em> and <em>Scan tubuhku</em>, two separate buttons</td><td>Merged into one flow. <em>Hitung Kaloriku</em> is now the single primary call to action and opens BioScan Lite in BodyFit Hub, where the user confirms body data and the app calculates calories. “Scan Tubuh” remains as an option in BodyFit Hub's scan menu.</td></tr>
+<tr><td><em>Gugah semangat ku</em> button</td><td>Dropped from the homepage.</td></tr>
+<tr><td>Photo collage under the buttons</td><td>Replaced by a large type headline, “Mulai sehat. Dari kondisi lo.”, so the call to action sits in the first screen.</td></tr>
+<tr><td>One landing page</td><td>Grew into a multi-page app with two areas, BodyFit Hub and Discipline Hub, now at source version v7.41.</td></tr>
+</tbody>
+</table>
+<p>The app uses no framework and no build step. Progress and preferences are stored in the browser with <code>localStorage</code>, and a service worker caches the app shell.</p>
+
+<div class="links"><a href="https://wellnesshubid.netlify.app" target="_blank" rel="noopener noreferrer">wellnesshubid.netlify.app ↗</a><a href="https://github.com/naraya07pedro-spec/wellnesshubid" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a></div>
+</article>
+</main>
+<footer><span>Evan Naraya · Front-End / Full-Stack Developer</span><span><a href="/">Portfolio</a><a href="/cv/">CV</a><a href="mailto:evannarayahp@gmail.com">Email</a></span></footer>
+</div>
+</body>
+</html>

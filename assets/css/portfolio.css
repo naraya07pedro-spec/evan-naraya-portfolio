@@ -233,3 +233,5 @@ a,[tabindex]{scroll-margin-top:100px}
 @media(prefers-reduced-motion:reduce){.site-card,.site-shot img{transition:none}.site-card:hover,.site-card:hover .site-shot img{transform:none}}
 .engagements .site-body p{margin-bottom:16px}
 .site-feature .site-body p.site-stack{margin-top:0}
+
+.case-link{margin:28px 0 8px;font-size:16px}.case-link a{color:var(--violet);border-bottom:1px solid rgba(163,139,250,.4);padding-bottom:2px}.case-link a:hover{color:white;border-color:white}
