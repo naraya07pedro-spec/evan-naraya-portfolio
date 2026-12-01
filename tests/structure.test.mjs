@@ -25,7 +25,7 @@ test('public source destinations and claim limits remain present',()=>{
  for(const path of ['agent-runtime-python','examples/agentic-systems-lab/knowledge-runtime','production-integration-reference','varevant.com/tree/main/n8n','gegetgigit.com','prestigeautodetailing.id','daddysuperclean.com','rerotiansolo.netlify.app','wellnesshubid.netlify.app'])assert.ok(html.includes(path));
  assert.ok(html.includes('v2 archive'));assert.ok(html.includes('preserved v2'));
  assert.ok(html.includes('lexical embeddings and extractive answers'));
- assert.ok(html.includes('Freelance engagements delivered through VAREVANT.'));
+ assert.ok(html.includes('Freelance client engagements.'));
  assert.ok(html.includes('21 operational workflows'));assert.ok(!/Six-workflow/i.test(html));
  assert.ok(!html.includes('MAXY'));
 });
