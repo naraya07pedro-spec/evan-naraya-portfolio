@@ -1,0 +1,85 @@
+.runtime-page {
+  width: min(100% - var(--pad) * 2, 64rem);
+  margin-inline: auto;
+  font-size: 1rem;
+}
+
+.runtime-header {
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.runtime-page a {
+  color: var(--violet);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.runtime-page a:hover {
+  color: var(--ink);
+}
+
+.runtime-intro {
+  padding-block: clamp(2.5rem, 8vw, 6rem) 2.5rem;
+}
+
+.runtime-intro h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  letter-spacing: -.06em;
+  line-height: 1.05;
+}
+
+.runtime-page p {
+  max-width: 68ch;
+}
+
+.runtime-intro > p:not(.kicker) {
+  font-size: 1.125rem;
+}
+
+.runtime-scope {
+  color: var(--muted);
+}
+
+.runtime-section {
+  border-top: 1px solid var(--line);
+  padding-block: 2rem;
+}
+
+.runtime-section h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.2;
+}
+
+.runtime-evidence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1rem;
+}
+
+.runtime-evidence article,
+.runtime-section pre {
+  padding: 1.125rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--bg2);
+}
+
+.runtime-evidence h3 {
+  margin: 0;
+}
+
+.runtime-section pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.runtime-page .runtime-cta {
+  display: inline-block;
+  max-width: 100%;
+  padding: .625rem 1rem;
+  border: 1px solid var(--violet);
+  border-radius: 99px;
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05050a">
+  <meta name="description" content="How a Python agent runtime recovers after worker failure and handles duplicate requests in a synthetic sandbox.">
+  <title>Bounded Agent Runtime | Evan Naraya</title>
+  <link rel="canonical" href="https://evannaraya.com/projects/bounded-agent-runtime/">
+  <link rel="stylesheet" href="/assets/css/portfolio.css">
+  <link rel="stylesheet" href="./case-study.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to case study</a>
+  <div class="runtime-page">
+    <header class="runtime-header">
+      <a href="/#work">← Back to portfolio work</a>
+    </header>
+    <main id="main" tabindex="-1">
+      <header class="runtime-intro">
+        <p class="kicker">Engineering case study</p>
+        <h1>Bounded Agent Runtime</h1>
+        <p>When a worker exits after a tool has acted, replaying the call can repeat its effect. This Python and FastAPI runtime records dispatch intent in PostgreSQL before the call so a replacement can reconcile the outcome by reading the provider’s state.</p>
+        <p class="runtime-scope">The demo uses a fake model and a local sandbox provider. Its notifications send no messages.</p>
+        <a href="https://github.com/naraya07pedro-spec/agent-runtime-python/tree/976d2d8f39133fb6f2c1f5bbe194d0222014eb00">Review the pinned source on GitHub</a>
+      </header>
+
+      <section class="runtime-section" aria-labelledby="evidence">
+        <h2 id="evidence">What the tests verify</h2>
+        <div class="runtime-evidence">
+          <article>
+            <h3>Crash and restart</h3>
+            <p>A worker subprocess exits after the sandbox records a notification. The execution is still in <code>TOOL_EXECUTING</code>. After lease expiry, a restarted reconciler finds the recorded outcome. The test asserts that the sandbox still has just one effect.</p>
+            <p>A second test exits just after a claim. The replacement takes a fresh lease, and the store rejects a late result submitted using the old lease.</p>
+            <a href="https://github.com/naraya07pedro-spec/agent-runtime-python/blob/976d2d8f39133fb6f2c1f5bbe194d0222014eb00/tests/failure_injection/test_process_death.py#L15-L125">Read the process-death tests</a>
+          </article>
+          <article>
+            <h3>Duplicate requests</h3>
+            <p>Submitting the same execution twice with the same idempotency key returns the original execution ID. The test expects a conflict if the prompt or business key changes under the same key, or if the same business key is submitted with a different key.</p>
+            <a href="https://github.com/naraya07pedro-spec/agent-runtime-python/blob/976d2d8f39133fb6f2c1f5bbe194d0222014eb00/tests/integration/test_runtime.py#L40-L52">Read the request identity test</a>
+          </article>
+        </div>
+        <p><a href="https://github.com/naraya07pedro-spec/agent-runtime-python/actions/runs/43427999254">See the verification run for this commit</a></p>
+      </section>
+
+      <section class="runtime-section" aria-labelledby="demo">
+        <h2 id="demo">Run the local demo</h2>
+        <p>Use Python 3.12 or later and Docker Compose. The smoke script submits a duplicate request over HTTP, checks that both responses carry the same ID, and approves a synthetic notification before waiting for it to complete.</p>
+        <pre><code>git clone https://github.com/naraya07pedro-spec/agent-runtime-python.git
+cd agent-runtime-python
+git checkout --detach 976d2d8f39133fb6f2c1f5bbe194d0222014eb00
+python3 scripts/bootstrap.py
+docker compose up --build -d --wait
+python3 scripts/smoke.py
+docker compose down</code></pre>
+        <a href="https://github.com/naraya07pedro-spec/agent-runtime-python/blob/976d2d8f39133fb6f2c1f5bbe194d0222014eb00/scripts/smoke.py#L43-L59">Read the demo assertions</a>
+      </section>
+
+      <footer class="runtime-section">
+        <a class="runtime-cta" href="https://www.linkedin.com/in/evannaraya">Contact Evan on LinkedIn</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
